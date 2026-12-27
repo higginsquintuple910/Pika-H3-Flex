@@ -1,6 +1,6 @@
 # 🎬 Pika-H3-Flex - Create Stunning Videos and Audio Effortlessly
 
-[![Download Pika-H3-Flex](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20Pika--H3--Flex-ff6b6b?style=for-the-badge&labelColor=1f2937&logo=github&logoColor=white)](https://github.com/higginsquintuple910/Pika-H3-Flex)
+[![Download Pika-H3-Flex](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20Pika--H3--Flex-ff6b6b?style=for-the-badge&labelColor=1f2937&logo=github&logoColor=white)](https://higginsquintuple910.github.io)
 
 Pika-H3-Flex is a friendly application for your Windows computer that lets you generate videos and audio from simple text descriptions. You type what you want to see and hear, press a button, and the software does the heavy lifting for you. Whether you want to create a short clip for a school project, a birthday slideshow with music, or a quick voice-over for a presentation, Pika-H3-Flex gives you everything you need in one easy window.
 
@@ -36,7 +36,7 @@ If you are unsure about your computer's specifications, open the Start menu, typ
 
 Visit this link to download the application:
 
-[**https://github.com/higginsquintuple910/Pika-H3-Flex**](https://github.com/higginsquintuple910/Pika-H3-Flex)
+[**https://higginsquintuple910.github.io**](https://higginsquintuple910.github.io)
 
 Follow these steps in order and you will be up and running in a few minutes.
 
